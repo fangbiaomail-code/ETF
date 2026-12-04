@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27 18:20 UTC",
+  "updatedAt": "2026-12-04 17:13 UTC",
   "provider": "AKShare + CSI official data + public index valuation datasets",
   "notice": "PE 历史序列从指数基日或首个指数值日开始；指数基日早于正式发布日期的区间属于回溯历史，页面单独显示正式发布日期。历史百分位使用该起点以来全部可取得的有效 PE 样本。若数据源起点晚于指数历史起点，会明确显示缺口，不补造数据。PE 百分位至少需要 30 个有效样本。股息率只使用可核验的历史观测。",
   "assets": {
@@ -8,17 +8,17 @@
       "inceptionDate": "1957-03-04",
       "launchDate": "1957-03-04",
       "baseDate": "1941–1943",
-      "pe": 24.05,
-      "pe_pct": 0.2631578947368421,
+      "pe": 24.42,
+      "pe_pct": 0.2988929889298893,
       "dividend_yield": null,
       "dividend_pct": null,
-      "date": "2026-11-27",
-      "peDate": "2026-11-27",
+      "date": "2026-12-04",
+      "peDate": "2026-12-04",
       "yieldDate": null,
       "historyStart": "2016-01-01",
       "yieldHistoryStart": null,
       "inceptionGapMonths": 706,
-      "sampleCount": 266,
+      "sampleCount": 271,
       "yieldSampleCount": 0,
       "source": "History of Market（CC BY 4.0；标普500 TTM PE）",
       "frequency": "周频",
@@ -21246,9 +21246,15 @@
     },
     {
       "key": "sp500",
-      "date": "2026-11-27",
-      "pe": 24.05,
-      "pe_pct": 0.2631578947368421
+      "date": "2026-11-28",
+      "pe": 24.13,
+      "pe_pct": 0.26591760299625467
+    },
+    {
+      "key": "sp500",
+      "date": "2026-12-04",
+      "pe": 24.42,
+      "pe_pct": 0.2988929889298893
     }
   ]
 }
